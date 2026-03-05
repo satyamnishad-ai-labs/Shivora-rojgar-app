@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #0096c7;
+  --color-secondary: #023e8a;
+  --color-navy: #102a43;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased select-none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white py-4 px-6 rounded-2xl font-bold text-xl shadow-lg active:scale-95 transition-all disabled:opacity-50 flex items-center justify-center gap-2;
+  }
+  
+  .card {
+    @apply bg-white p-5 rounded-3xl shadow-sm border border-slate-100;
+  }
+  
+  .input-field {
+    @apply w-full p-4 bg-white border-2 border-slate-200 rounded-2xl focus:border-primary outline-none text-lg transition-all;
+  }
+}
+
+/* Custom animations */
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

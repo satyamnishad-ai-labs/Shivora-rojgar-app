@@ -1,0 +1,8 @@
+{
+  "name": "Shivora-Rozgar",
+  "description": "A simple marketplace connecting daily wage laborers with contractors for short-term jobs.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
